@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Pipe Panic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="game-panel" aria-label="Pipe Panic game">
+      <header class="top-bar">
+        <div>
+          <p class="eyebrow">Pipe Panic</p>
+          <h1>Pipe Panic</h1>
+        </div>
+        <div class="stats" aria-label="Game stats">
+          <div>
+            <span>Level</span>
+            <strong id="level">1</strong>
+          </div>
+          <div>
+            <span>Flow</span>
+            <strong id="flow">0%</strong>
+          </div>
+          <div>
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+        </div>
+      </header>
+
+      <div class="board-wrap">
+        <canvas id="game" width="720" height="720" aria-label="Pipe Panic board"></canvas>
+        <div class="overlay" id="overlay">
+          <h2 id="overlay-title">Pipe Panic</h2>
+          <p id="overlay-copy">Connect the intake to the drain before pressure fills the line.</p>
+          <button id="start-btn" type="button">Start</button>
+        </div>
+      </div>
+
+      <footer class="controls">
+        <button id="rotate-left" type="button" aria-label="Rotate selected pipe left">Left</button>
+        <button id="rotate-right" type="button" aria-label="Rotate selected pipe right">Right</button>
+        <button id="restart" type="button">Restart</button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
